@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Mejora tu estudio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Mejora tu estudio</a>
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="cursos.html">Cursos</a>
+            <a href="guias.html">Guías</a>
+            <a href="recursos.html">Recursos</a>
+            <a href="blog.html">Blog</a>
+            <a href="tienda.html" class="nav-highlight">Tienda</a>
+            <a href="sobre-mi.html">Sobre mí</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Menú">☰</button>
+    </header>
+
+    <section class="blog-header">
+        <h1>Blog</h1>
+        <p>Artículos, guías y consejos para estudiar mejor en la vida real.</p>
+        <div class="search-bar">
+            <input type="text" placeholder="Buscar artículos..." id="search-input">
+            <button type="button">🔍</button>
+        </div>
+        <div class="category-filters">
+            <button class="active">Aprender y estudiar</button>
+            <button>Organización y método</button>
+            <button>Etapas educativas</button>
+            <button>Vida real y estudio</button>
+            <button>Exámenes y trabajos finales</button>
+        </div>
+    </section>
+
+    <section class="products-section">
+        <div class="course-grid">
+            <article class="course-card">
+                <div class="course-card-image">🧠</div>
+                <div class="course-card-content">
+                    <h3>Cómo funciona tu cerebro al estudiar</h3>
+                    <p>Entendé qué pasa en tu cerebro cuando aprendés y cómo podés aprovecharlo a tu favor.</p>
+                    <span class="btn btn-secondary btn-small">Leer artículo</span>
+                </div>
+            </article>
+            <article class="course-card">
+                <div class="course-card-image">📋</div>
+                <div class="course-card-content">
+                    <h3>Por qué no te organizás aunque tengas agenda</h3>
+                    <p>Exploramos las razones detrás de la falta de organización en el estudio y cómo mejorar.</p>
+                    <span class="btn btn-secondary btn-small">Leer artículo</span>
+                </div>
+            </article>
+            <article class="course-card">
+                <div class="course-card-image">⏰</div>
+                <div class="course-card-content">
+                    <h3>Estudiar y trabajar a la vez: cómo hacerlo posible</h3>
+                    <p>Planificación real para estudiar mientras cuidás a tus hijos y mantenés un equilibrio.</p>
+                    <span class="btn btn-secondary btn-small">Leer artículo</span>
+                </div>
+            </article>
+        </div>
+        <div style="text-align: center; margin-top: 2rem;">
+            <a href="tienda.html" class="btn btn-primary">Ver todos los artículos</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">📷</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="YouTube">▶️</a>
+            </div>
+            <p class="copyright">Copyright © 2024 Mejora tu estudio. Todos los derechos reservados.</p>
+            <a href="#" class="back-top">Volver arriba</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
